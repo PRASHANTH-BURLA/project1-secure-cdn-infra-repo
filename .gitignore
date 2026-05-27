@@ -1,0 +1,15 @@
+# Terraform Core
+**/.terraform/
+
+# Variables & Secrets (Protects dev.tfvars in /terraform folder)
+**/*.tfvars
+**/*.tfvars.json
+
+# State Files (Protects local testing files)
+**/*.tfstate
+**/*.tfstate.*
+
+# Logs & Junk
+**/*.log
+.DS_Store
+Thumbs.db
